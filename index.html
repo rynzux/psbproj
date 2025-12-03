@@ -10,18 +10,28 @@
 <body>
 
 <div class="container">
+    <!-- Mobile toggle buttons (hidden on desktop) -->
+    <div class="mobile-toggle">
+        <button class="mobile-toggle-btn login-mobile-btn active">Login</button>
+        <button class="mobile-toggle-btn register-mobile-btn">Register</button>
+    </div>
+
+    <!-- LOGIN FORM -->
     <div class="form-box login">
         <form id="login-form">
             <h1>Welcome to PlastiCycle</h1>
             <p class="tagline">Plastic Recycling & Rewards System</p>
             
             <div class="input-box">
-                <input type="text" id="login-username" placeholder="Username" required>
+                <div class="input-label">Username</div>
+                <input type="text" id="login-username" placeholder="Enter your username" required>
                 <i class='bx bxs-user'></i>
             </div>
-            <div class="input-box">
-                <input type="password" id="login-password" placeholder="Password" required>
-                <i class='bx bxs-lock-alt'></i>
+            
+            <div class="input-box password">
+                <div class="input-label">Password</div>
+                <input type="password" id="login-password" placeholder="Enter your password" required>
+                <i class='bx bxs-lock-alt password-toggle'></i>
             </div>
             
             <div class="forgot-link">
@@ -29,6 +39,8 @@
             </div>
             
             <button type="submit" class="btn">Login</button>
+            
+            <p class="demo-hint">Demo: admin / admin123</p>
             
             <p class="or-divider">or login with</p>
             
@@ -38,7 +50,9 @@
                 <a href="#" class="github"><i class='bx bxl-github'></i></a>
             </div>
             
-            <p class="demo-hint">Demo: admin / admin123</p>
+            <p class="register-link">
+                Don't have an account? <a href="#" class="register-switch">Register here</a>
+            </p>
         </form>
     </div>
 
@@ -49,19 +63,26 @@
             <p class="tagline">Join PlastiCycle Recycling Program</p>
             
             <div class="input-box">
-                <input type="text" id="register-username" placeholder="Username" required>
+                <div class="input-label">Username</div>
+                <input type="text" id="register-username" placeholder="Choose a username" required>
                 <i class='bx bxs-user'></i>
             </div>
+            
             <div class="input-box">
-                <input type="email" id="register-email" placeholder="Email" required>
+                <div class="input-label">Email</div>
+                <input type="email" id="register-email" placeholder="Enter your email" required>
                 <i class='bx bxs-envelope'></i>
             </div>
-            <div class="input-box">
-                <input type="password" id="register-password" placeholder="Password" required>
-                <i class='bx bxs-lock-alt'></i>
+            
+            <div class="input-box password">
+                <div class="input-label">Password</div>
+                <input type="password" id="register-password" placeholder="Create a password" required>
+                <i class='bx bxs-lock-alt password-toggle'></i>
             </div>
-            <div class="input-box">
-                <input type="password" id="register-confirm" placeholder="Confirm Password" required>
+            
+            <div class="input-box password">
+                <div class="input-label">Confirm Password</div>
+                <input type="password" id="register-confirm" placeholder="Confirm your password" required>
                 <i class='bx bxs-lock-alt'></i>
             </div>
             
@@ -79,10 +100,14 @@
                 <a href="#" class="facebook"><i class='bx bxl-facebook'></i></a>
                 <a href="#" class="github"><i class='bx bxl-github'></i></a>
             </div>
+            
+            <p class="register-link">
+                Already have an account? <a href="#" class="login-switch">Login here</a>
+            </p>
         </form>
     </div>
 
-    <!-- TOGGLE PANEL -->
+    <!-- TOGGLE PANEL (Desktop only) -->
     <div class="toggle-box">
         <div class="toggle-panel toggle-left">
             <div class="logo">
